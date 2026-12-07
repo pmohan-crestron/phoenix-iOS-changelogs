@@ -1,0 +1,10 @@
+Phoenix iOS RC – Version Phoenix_RC_2026120701
+===========================================================
+Generated on: 2026-12-07 11:32 CST
+Branch: 4.13
+Previous commit SHA: 9b3b276984ece001fe7c8cbafe522a950d8a3bef
+===========================================================
+
+f15dc55cce Merge pull request #7736 from CrestronEng/CHOME-133954 (Michael Gaines, 2026-12-07 12:30:27 -0500)
+421e9cb261 Renew the token after a long 2-hour session (Michael Gaines, 2026-12-07 08:54:51 -0500)
+7c6f89dd1b CHOME-133954 - Carplay not connecting to home after a long disconnect (Michael Gaines, 2026-12-04 14:06:03 -0500)
