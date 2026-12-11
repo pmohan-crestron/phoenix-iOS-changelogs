@@ -1,0 +1,10 @@
+Phoenix iOS RC – Version Phoenix_RC_2026121001
+===========================================================
+Generated on: 2026-12-10 22:56 CST
+Branch: 4.13
+Previous commit SHA: f15dc55cce8145bdb1760714b8054726fff4bea2
+===========================================================
+
+293fdccd38 Merge pull request #7752 from CrestronEng/CHOME-134505 (Michael Gaines, 2026-12-10 23:55:43 -0500)
+026a4142b9 Removed NSVoIPUsageDescription to be safe (Michael Gaines, 2026-12-10 17:19:49 -0500)
+1ecbb866c3 Removed the VoiP background mode - App Store rejects the app with it (Michael Gaines, 2026-12-10 17:14:33 -0500)
